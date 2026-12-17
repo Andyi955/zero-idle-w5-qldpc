@@ -1,0 +1,27 @@
+﻿
+=== SERIAL BP-OSD BENCH: ibm_gross_144_12_12.json | [[144, 12, 12]] depth=7 mode=circuit rounds=6 shots=24000 ===
+   p_phys    fails     shots   P_L(block)    P_L/round  P_L/(k*rnd)    osd%  time_s
+  0.00200        0     24000      0.000e0      0.000e0      0.000e0    4.6%   16.1s
+  0.00250        2     24000     8.333e-5     1.389e-5     1.157e-6    9.1%   24.1s
+  0.00300        6     24000     2.500e-4     4.167e-5     3.473e-6   15.0%   30.8s
+  0.00350       40     24000     1.667e-3     2.780e-4     2.316e-5   23.4%   44.1s
+=== SERIAL BP-OSD BENCH: w5_rank18_2B-MB_Z5xZ6_n60_k4_d8.json | [[60, 4, 8]] depth=5 mode=circuit rounds=6 shots=40000 ===
+   p_phys    fails     shots   P_L(block)    P_L/round  P_L/(k*rnd)    osd%  time_s
+  0.00150        4     40008     9.998e-5     1.666e-5     4.166e-6    1.8%    2.2s
+  0.00200        7     40008     1.750e-4     2.916e-5     7.291e-6    3.6%    3.0s
+  0.00250       22     40008     5.499e-4     9.167e-5     2.292e-5    5.9%    4.0s
+  0.00300       45     40008     1.125e-3     1.876e-4     4.689e-5    9.0%    5.4s
+=== SERIAL BP-OSD BENCH: w5_rank40_LP-2x2_Z50_n200_k8_d10.json | [[200, 8, 10]] depth=5 mode=circuit rounds=6 shots=24000 ===
+   p_phys    fails     shots   P_L(block)    P_L/round  P_L/(k*rnd)    osd%  time_s
+  0.00250        0     24000      0.000e0      0.000e0      0.000e0   21.4%   38.6s
+  0.00300        0     24000      0.000e0      0.000e0      0.000e0   31.2%   51.5s
+  0.00350        1     24000     4.167e-5     6.945e-6     8.681e-7   41.0%   61.9s
+  0.00400        4     24000     1.667e-4     2.778e-5     3.472e-6   51.6%   71.9s
+  0.00450        9     24000     3.750e-4     6.251e-5     7.814e-6   61.5%   91.2s
+=== SERIAL BP-OSD BENCH: v2w5_rank02_LP-2x2_Z5xZ12_n240_k8_d12.json | [[240, 8, 12]] depth=5 mode=circuit rounds=6 shots=16000 ===
+   p_phys    fails     shots   P_L(block)    P_L/round  P_L/(k*rnd)    osd%  time_s
+  0.00350        0     16008      0.000e0      0.000e0      0.000e0   48.3%   69.7s
+  0.00400        1     16008     6.247e-5     1.041e-5     1.301e-6   58.2%   71.5s
+  0.00450        8     16008     4.998e-4     8.331e-5     1.041e-5   69.1%   78.2s
+  0.00500        8     16008     4.998e-4     8.331e-5     1.041e-5   77.3%   90.5s
+  0.00550       22     16008     1.374e-3     2.292e-4     2.865e-5   84.2%   94.8s

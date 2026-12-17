@@ -1,0 +1,88 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{12}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Bravyi}\ \emph {et~al.}(2024)\citenamefont {Bravyi}, \citenamefont {Cross}, \citenamefont {Gambetta}, \citenamefont {Maslov}, \citenamefont {Rall},\ and\ \citenamefont {Yoder}}]{Bravyi2024Gross}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Bravyi}}, \bibinfo {author} {\bibfnamefont {A.~W.}\ \bibnamefont {Cross}}, \bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont {Gambetta}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Maslov}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Rall}},\ and\ \bibinfo {author} {\bibfnamefont {T.~J.}\ \bibnamefont {Yoder}},\ }\bibfield  {title} {\bibinfo {title} {High-threshold and low-overhead fault-tolerant quantum memory},\ }\href {https://doi.org/10.1038/s41586-024-07107-7} {\bibfield  {journal} {\bibinfo  {journal} {Nature}\ }\textbf {\bibinfo {volume} {627}},\ \bibinfo {pages} {778} (\bibinfo {year} {2024})},\ \Eprint {https://arxiv.org/abs/2308.07915} {arXiv:2308.07915 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ye}\ and\ \citenamefont {Delfosse}(2025)}]{Ye2025BB5}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Ye}}\ and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Delfosse}},\ }\bibfield  {title} {\bibinfo {title} {Quantum error correction for long chains of trapped ions},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Quantum}\ } (\bibinfo {year} {2025})},\ \Eprint {https://arxiv.org/abs/2503.22071} {arXiv:2503.22071 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cruz-Benito}(2026)}]{CruzBenito2026LLMBB5}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Cruz-Benito}},\ }\href@noop {} {\bibinfo {title} {Large language model-guided discovery of weight-five bivariate bicycle codes}} (\bibinfo {year} {2026}),\ \Eprint {https://arxiv.org/abs/2610.06623} {arXiv:2610.06623 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Khesin}\ and\ \citenamefont {Lu}(2026)}]{Khesin2026Mirror}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~B.}\ \bibnamefont {Khesin}}\ and\ \bibinfo {author} {\bibfnamefont {J.~Z.}\ \bibnamefont {Lu}},\ }\href@noop {} {\bibinfo {title} {Mirror codes: High-threshold quantum {LDPC} codes beyond the {CSS} regime}} (\bibinfo {year} {2026}),\ \Eprint {https://arxiv.org/abs/2603.05496} {arXiv:2603.05496 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Panteleev}\ and\ \citenamefont {Kalachev}(2021)}]{Panteleev2021Degenerate}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Panteleev}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Kalachev}},\ }\bibfield  {title} {\bibinfo {title} {Degenerate quantum {LDPC} codes with good finite length performance},\ }\href {https://doi.org/10.22331/q-2021-11-22-585} {\bibfield  {journal} {\bibinfo  {journal} {Quantum}\ }\textbf {\bibinfo {volume} {5}},\ \bibinfo {pages} {585} (\bibinfo {year} {2021})},\ \Eprint {https://arxiv.org/abs/1904.02703} {arXiv:1904.02703 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Panteleev}\ and\ \citenamefont {Kalachev}(2022)}]{Panteleev2022LiftedProduct}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Panteleev}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Kalachev}},\ }\bibfield  {title} {\bibinfo {title} {Quantum {LDPC} codes with almost linear minimum distance},\ }\href {https://doi.org/10.1109/TIT.2021.3119384} {\bibfield  {journal} {\bibinfo  {journal} {IEEE Transactions on Information Theory}\ }\textbf {\bibinfo {volume} {68}},\ \bibinfo {pages} {5937} (\bibinfo {year} {2022})},\ \Eprint {https://arxiv.org/abs/2012.04068} {arXiv:2012.04068 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Voss}\ \emph {et~al.}(2024)\citenamefont {Voss}, \citenamefont {Xian}, \citenamefont {Haug},\ and\ \citenamefont {Bharti}}]{Voss2024Multivariate}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Voss}}, \bibinfo {author} {\bibfnamefont {S.~J.}\ \bibnamefont {Xian}}, \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Haug}},\ and\ \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Bharti}},\ }\href@noop {} {\bibinfo {title} {Multivariate bicycle codes}} (\bibinfo {year} {2024}),\ \Eprint {https://arxiv.org/abs/2406.19151} {arXiv:2406.19151 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Breuckmann}\ and\ \citenamefont {Burton}(2024)}]{Breuckmann2024FoldTransversal}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.~P.}\ \bibnamefont {Breuckmann}}\ and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Burton}},\ }\bibfield  {title} {\bibinfo {title} {Fold-transversal {Clifford} gates for quantum codes},\ }\href {https://doi.org/10.22331/q-2024-06-13-1372} {\bibfield  {journal} {\bibinfo  {journal} {Quantum}\ }\textbf {\bibinfo {volume} {8}},\ \bibinfo {pages} {1372} (\bibinfo {year} {2024})},\ \Eprint {https://arxiv.org/abs/2202.06647} {arXiv:2202.06647 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Eberhardt}\ and\ \citenamefont {Steffan}(2025)}]{Eberhardt2024LogicalBB}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~N.}\ \bibnamefont {Eberhardt}}\ and\ \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Steffan}},\ }\bibfield  {title} {\bibinfo {title} {Logical operators and fold-transversal gates of bivariate bicycle codes},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {IEEE Transactions on Information Theory}\ } (\bibinfo {year} {2025})},\ \Eprint {https://arxiv.org/abs/2407.03973} {arXiv:2407.03973 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Rajpurohit}\ \emph {et~al.}(2026)\citenamefont {Rajpurohit}, \citenamefont {Lalitha},\ and\ \citenamefont {Garani}}]{Rajpurohit2026CLP}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~P.}\ \bibnamefont {Rajpurohit}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont {Lalitha}},\ and\ \bibinfo {author} {\bibfnamefont {S.~S.}\ \bibnamefont {Garani}},\ }\href@noop {} {\bibinfo {title} {Coset lifted product codes: Constructing quantum {LDPC} codes from non-normal subgroup actions}} (\bibinfo {year} {2026}),\ \Eprint {https://arxiv.org/abs/2610.12782} {arXiv:2610.12782 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lin}\ and\ \citenamefont {Pryadko}(2024)}]{Lin2024TwoBlock}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.-K.}\ \bibnamefont {Lin}}\ and\ \bibinfo {author} {\bibfnamefont {L.~P.}\ \bibnamefont {Pryadko}},\ }\bibfield  {title} {\bibinfo {title} {Quantum two-block group algebra codes},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Physical Review A}\ }\textbf {\bibinfo {volume} {109}},\ \bibinfo {pages} {022407} (\bibinfo {year} {2024})},\ \Eprint {https://arxiv.org/abs/2306.16400} {arXiv:2306.16400 [quant-ph]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Roffe}\ \emph {et~al.}(2020)\citenamefont {Roffe}, \citenamefont {White}, \citenamefont {Burton},\ and\ \citenamefont {Campbell}}]{Roffe2020BPOSD}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Roffe}}, \bibinfo {author} {\bibfnamefont {D.~R.}\ \bibnamefont {White}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Burton}},\ and\ \bibinfo {author} {\bibfnamefont {E.~T.}\ \bibnamefont {Campbell}},\ }\bibfield  {title} {\bibinfo {title} {Decoding across the quantum low-density parity-check code landscape},\ }\href {https://doi.org/10.1103/PhysRevResearch.2.043423} {\bibfield  {journal} {\bibinfo  {journal} {Physical Review Research}\ }\textbf {\bibinfo {volume} {2}},\ \bibinfo {pages} {043423} (\bibinfo {year} {2020})},\ \Eprint {https://arxiv.org/abs/2005.07016} {arXiv:2005.07016 [quant-ph]} \BibitemShut {NoStop}%
+\end{thebibliography}%

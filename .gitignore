@@ -1,0 +1,30 @@
+# Rust build artifacts (regenerate via `cargo build --release`)
+/target/
+**/*.rs.bk
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# LaTeX auxiliary build files
+arxiv_submission/*.aux
+arxiv_submission/*.log
+arxiv_submission/*.out
+arxiv_submission/*.blg
+arxiv_submission/*.fls
+arxiv_submission/*.fdb_latexmk
+arxiv_submission/*.synctex.gz
+
+# Local submission notes & pre-packed upload archives (regenerate from arxiv_submission/)
+arxiv_submission/ENDORSEMENT_EMAIL.txt
+arxiv_submission/SUBMISSION_GUIDE.md
+arxiv_submission.zip
+arxiv_submission.tar.gz
+arxiv_ready_to_upload.zip
+arxiv_ready_to_upload.tar.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/

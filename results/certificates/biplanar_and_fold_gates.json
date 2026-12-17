@@ -1,0 +1,252 @@
+[
+  {
+    "file": "blitz_w5_rank12_LP2-W5_Z42_n168_k4_d14.json",
+    "n": 168,
+    "k": 4,
+    "d": 14,
+    "group": "Z42",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 4,
+      "layer1_cycle_lens": [
+        84
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 6,
+      "layer2_prism_cycle_lens": [
+        28
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 60
+  },
+  {
+    "file": "blitz_w5_rank09_LP2-W5_Z48_n192_k4_d16.json",
+    "n": 192,
+    "k": 4,
+    "d": 16,
+    "group": "Z48",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 16,
+      "layer1_cycle_lens": [
+        24
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 6,
+      "layer2_prism_cycle_lens": [
+        32
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 60
+  },
+  {
+    "file": "w5_rank40_LP-2x2_Z50_n200_k8_d10.json",
+    "n": 200,
+    "k": 8,
+    "d": 10,
+    "group": "Z50",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 4,
+      "layer1_cycle_lens": [
+        100
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        20
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 4080
+  },
+  {
+    "file": "v2w5_rank04_LP-2x2_Z55_n220_k8_d11.json",
+    "n": 220,
+    "k": 8,
+    "d": 11,
+    "group": "Z55",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 4,
+      "layer1_cycle_lens": [
+        110
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        22
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 4080
+  },
+  {
+    "file": "v2w5_rank02_LP-2x2_Z5xZ12_n240_k8_d12.json",
+    "n": 240,
+    "k": 8,
+    "d": 12,
+    "group": "Z5xZ12",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 6,
+      "layer1_cycle_lens": [
+        60,
+        120
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        24
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 4080
+  },
+  {
+    "file": "w5_rank03_LP-2x2_Z15x_7Z4_n240_k8_d12.json",
+    "n": 240,
+    "k": 8,
+    "d": 12,
+    "group": "Z15x_7Z4",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 32,
+      "layer1_cycle_lens": [
+        10,
+        30
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        24
+      ],
+      "crossings": 0
+    }
+  },
+  {
+    "file": "v3w5_rank04_LP-2x2_Z70_n280_k8_d14.json",
+    "n": 280,
+    "k": 8,
+    "d": 14,
+    "group": "Z70",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 8,
+      "layer1_cycle_lens": [
+        70
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        28
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 4080
+  },
+  {
+    "file": "v3w5_rank03_LP-2x2_Z75_n300_k8_d15.json",
+    "n": 300,
+    "k": 8,
+    "d": 15,
+    "group": "Z75",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 4,
+      "layer1_cycle_lens": [
+        150
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        30
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 4080
+  },
+  {
+    "file": "blitz_w5_rank02_LP2-W5_Z80_n320_k8_d16.json",
+    "n": 320,
+    "k": 8,
+    "d": 16,
+    "group": "Z80",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 24,
+      "layer1_cycle_lens": [
+        20,
+        40
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        32
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 4080
+  },
+  {
+    "file": "v3w5_rank01_LP-2x2_Z90_n360_k8_d18.json",
+    "n": 360,
+    "k": 8,
+    "d": 18,
+    "group": "Z90",
+    "biplanar": {
+      "thickness": 2,
+      "layer1_deg": 2,
+      "layer1_num_cycles": 16,
+      "layer1_cycle_lens": [
+        30,
+        90
+      ],
+      "layer2_deg": 3,
+      "layer2_num_prisms": 10,
+      "layer2_prism_cycle_lens": [
+        36
+      ],
+      "crossings": 0
+    },
+    "fold_H": true,
+    "fold_CZ": true,
+    "fold_CZ_order": 2,
+    "clifford_group_order": 4080
+  }
+]

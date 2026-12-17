@@ -1,0 +1,42 @@
+[
+  {
+    "file": "v2w5_rank04_LP-2x2_Z55_n220_k8_d11.json",
+    "n": 220,
+    "k": 8,
+    "d_lb_proven": 11,
+    "d_ub": 11,
+    "exact": true
+  },
+  {
+    "file": "v2w5_rank02_LP-2x2_Z5xZ12_n240_k8_d12.json",
+    "n": 240,
+    "k": 8,
+    "d_lb_proven": 11,
+    "d_ub": 12,
+    "exact": false
+  },
+  {
+    "file": "v3w5_rank01_LP-2x2_Z90_n360_k8_d18.json",
+    "n": 360,
+    "k": 8,
+    "d_lb_proven": 10,
+    "d_ub": 18,
+    "exact": false
+  },
+  {
+    "file": "w6_rank14_2B-MB_Z2xZ2xZ15_n120_k8_d12.json",
+    "n": 120,
+    "k": 8,
+    "d_lb_proven": 8,
+    "d_ub": 12,
+    "exact": false
+  },
+  {
+    "file": "v2w6_rank03_LP-2x2_Z7xZ7_n196_k12_d14.json",
+    "n": 196,
+    "k": 12,
+    "d_lb_proven": 10,
+    "d_ub": 14,
+    "exact": false
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "codes": [
+    {
+      "file": "w5_rank18_2B-MB_Z5xZ6_n60_k4_d8.json",
+      "n": 60,
+      "k": 4,
+      "d": 8,
+      "family": "2B-MB",
+      "group": "Z5xZ6",
+      "has_exact_invol_fold_H": true,
+      "generators": [
+        "Shift(s=3,sg=1) (logical order 2)",
+        "Shift(s=3,sg=-1) (logical order 2)",
+        "Fold-H(bp=(1, 0),s=0,invol=True) (logical order 1)"
+      ],
+      "logical_clifford_subgroup_order": 2,
+      "capped": false,
+      "routing": {
+        "V_total": 120,
+        "E_edges": 300,
+        "D": 5,
+        "idle_frac": 0.0,
+        "euler_min_planar_layers": 2,
+        "edges_per_vertex": 2.5
+      }
+    },
+    {
+      "file": "w5_rank40_LP-2x2_Z50_n200_k8_d10.json",
+      "n": 200,
+      "k": 8,
+      "d": 10,
+      "family": "LP-2x2",
+      "group": "Z50",
+      "has_exact_invol_fold_H": true,
+      "generators": [
+        "T_1 (cyclic shift +1) (logical order 5)",
+        "Fold-H (involution=True, shift=25) (logical order 2)"
+      ],
+      "logical_clifford_subgroup_order": 10,
+      "capped": false,
+      "routing": {
+        "V_total": 400,
+        "E_edges": 1000,
+        "D": 5,
+        "idle_frac": 0.0,
+        "euler_min_planar_layers": 2,
+        "edges_per_vertex": 2.5
+      }
+    },
+    {
+      "file": "v2w5_rank04_LP-2x2_Z55_n220_k8_d11.json",
+      "n": 220,
+      "k": 8,
+      "d": 11,
+      "family": "LP-2x2",
+      "group": "Z55",
+      "has_exact_invol_fold_H": true,
+      "generators": [
+        "T_1 (cyclic shift +1) (logical order 5)",
+        "Fold-H (involution=True, shift=10) (logical order 2)"
+      ],
+      "logical_clifford_subgroup_order": 10,
+      "capped": false,
+      "routing": null
+    },
+    {
+      "file": "v2w5_rank02_LP-2x2_Z5xZ12_n240_k8_d12.json",
+      "n": 240,
+      "k": 8,
+      "d": 12,
+      "family": "LP-2x2",
+      "group": "Z5xZ12",
+      "has_exact_invol_fold_H": true,
+      "generators": [
+        "T_(1,0) (logical order 5)",
+        "T_(0,1) (logical order 1)",
+        "Fold-H (involution=True, shift=8) (logical order 2)"
+      ],
+      "logical_clifford_subgroup_order": 10,
+      "capped": false,
+      "routing": {
+        "V_total": 480,
+        "E_edges": 1200,
+        "D": 5,
+        "idle_frac": 0.0,
+        "euler_min_planar_layers": 2,
+        "edges_per_vertex": 2.5
+      }
+    },
+    {
+      "file": "v3w5_rank01_LP-2x2_Z90_n360_k8_d18.json",
+      "n": 360,
+      "k": 8,
+      "d": 18,
+      "family": "LP-2x2",
+      "group": "Z90",
+      "has_exact_invol_fold_H": true,
+      "generators": [
+        "T_1 (cyclic shift +1) (logical order 5)",
+        "Fold-H (involution=True, shift=34) (logical order 2)"
+      ],
+      "logical_clifford_subgroup_order": 10,
+      "capped": false,
+      "routing": {
+        "V_total": 720,
+        "E_edges": 1800,
+        "D": 5,
+        "idle_frac": 0.0,
+        "euler_min_planar_layers": 2,
+        "edges_per_vertex": 2.5
+      }
+    }
+  ],
+  "ibm_gross_ref": {
+    "V_total": 288,
+    "E_edges": 864,
+    "D": 7,
+    "idle_frac": 0.14285714285714285,
+    "euler_min_planar_layers": 2,
+    "edges_per_vertex": 3.0
+  }
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these codes, proofs, circuits, or benchmarks, please cite this work."
+title: "Zero-Idle Depth-5 Weight-5 and Multi-Block Non-CSS Quantum LDPC Codes: Algebraic Structure, Biplanarity, Fold-Transversal SL(2, F_{2^{c-1}}) Gates, and Circuit-Level Superiority"
+type: software
+version: "1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/Andyi955/zero-idle-w5-qldpc"
+license: MIT
+keywords:
+  - quantum error correction
+  - quantum LDPC codes
+  - lifted product codes
+  - fault-tolerant quantum computing
+  - fold-transversal Clifford gates
+  - non-CSS stabilizer codes
+  - BP-OSD decoding
+authors:
+  - family-names: "Ivory"
+    given-names: "Andrew"
