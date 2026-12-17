@@ -1,8 +1,11 @@
 # Zero-Idle Depth-5 Weight-5 and Multi-Block Non-CSS Quantum LDPC Codes
 
+[![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35360629.v1-blue)](https://doi.org/10.6084/m9.figshare.35360629.v1)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 **High-efficiency, low-depth fault-tolerant quantum error-correcting codes discovered via algebraic synthesis, verified by exact SAT/Clifford provers, and benchmarked under calibrated circuit-level depolarizing noise.**
 
-> See **[PAPER.md](PAPER.md)** for the full research manuscript, algebraic theorems, exact verification tables, and circuit-level performance analysis.
+> **Published Preprint (DOI):** [https://doi.org/10.6084/m9.figshare.35360629.v1](https://doi.org/10.6084/m9.figshare.35360629.v1) | **PDF Release:** [v1.0.0](https://github.com/Andyi955/zero-idle-w5-qldpc/releases/tag/v1.0.0) | **Markdown Manuscript:** [PAPER.md](PAPER.md)
 
 ---
 
@@ -12,11 +15,11 @@
    - Breaks the prior 2025–2026 Weight-5 encoding efficiency ceiling ($Q = kd^2/n = 4.29$, BB5 / LLM-BB5) up to **`[[360, 8, 18]]` ($Q = 7.20$, +68%)**, with exact SAT-proven frontier breakthroughs including **`[[60, 4, 8]]`* ($Q = 4.27$)**, **`[[200, 8, 10]]`* ($Q = 4.00$)**, and **`[[220, 8, 11]]`* ($Q = 4.40$)**.
    - Every tested member of this family (`n = 60, 192, 200, 240, 300, 320, 360`) is **Clifford-verified to admit a Zero-Idle Depth-$D=5$ syndrome extraction circuit** (zero idle qubit/ancilla layers, 29% shallower than IBM Gross Code's proven minimum $D=7$, and maximum hook-error weight $\le 2$ vs. $3$).
 
-2. **21x–34x Lower Circuit-Level Logical Error Rate than IBM Gross Code (*Nature* 2024)**:
-   - Under calibrated 6-round circuit-level depolarizing noise decoded with Serial BP + OSD-CS (`src/bin/ft_bench.rs`), calibrated directly on IBM Gross `[[144, 12, 12]]`:
-     - At **$p = 0.5\%$**: SAT-proven exact `[[200, 8, 10]]` ($D=5$) achieves **$P_L/(k\cdot\text{round}) = 1.65\times 10^{-5}$** — **$21.6\times$ lower than IBM Gross (`3.57e-4`)** and **$15.1\times$ lower than the $d=11$ Surface Code (`2.50e-4`) at $4.84\times$ lower qubit overhead**.
-     - At **$p = 0.6\%$**: `[[240, 8, 12]]` ($D=5$) achieves **$4.14\times 10^{-5}$** (**$34.0\times$ lower than IBM Gross**, **$24.6\times$ lower than $d=11$ Surface Code**), while even compact 60-qubit `[[60, 4, 8]]`* ($D=5$) beats both IBM Gross and the $d=11$ Surface Code.
-     - At **$p = 0.8\%$**: Monotonic distance suppression across `[[200,8,10]] -> [[240,8,12]] -> [[360,8,18]]` (**$4.38\times 10^{-4}$, $22.1\times$ lower than IBM Gross**) demonstrates a **circuit-level threshold $p_{\text{th}} > 0.85\%$**.
+2. **18x–47x Lower Circuit-Level Logical Error Rate than IBM Gross Code (*Nature* 2024)**:
+   - Under calibrated 6-round circuit-level depolarizing noise decoded with Serial BP + OSD-CS (`src/bin/ft_bench.rs`, up to 50,000 shots/point), verified identically against Bravyi et al.'s published 7-round Gross schedule and canonical hook-oriented $Z$/$N$ Surface Code schedules ($d_{\text{circ}} = 7, 11$):
+     - At **$p = 0.35\%$–$0.50\%$**: SAT-proven exact `[[200, 8, 10]]`* ($D=5$) beats IBM Gross by **$18.0\times$–$26.7\times$** ($1.65\times 10^{-5}$ vs. $3.57\times 10^{-4}$ / Bravyi exact $3.36\times 10^{-4}$ at $p=0.50\%$) and beats the canonical $d=11$ Surface Code (`1.00e-4`) by **$6.0\times$ at $4.84\times$ lower qubit overhead**.
+     - At **$p = 0.40\%$–$0.60\%$**: `[[240, 8, 12]]` ($D=5$) beats IBM Gross by **$34.0\times$–$47.3\times$** ($30.0\times$–$35.3\times$ vs. Bravyi exact) and beats the canonical $d=11$ Surface Code by **$9.3\times$–$10.5\times$ at $4.03\times$ lower qubit overhead** (empirical power-law slope $\alpha = 9.06$ vs. $8.29$ for IBM Gross), while compact 60-qubit `[[60, 4, 8]]`* ($D=5$) beats IBM Gross ($p = 0.60\%$–$0.80\%$) and the canonical $d=7$ Surface Code ($p = 0.50\%$–$0.60\%$, $3.27\times$ lower overhead).
+     - At **$p = 0.80\%$**: Monotonic distance suppression across `[[200,8,10]]* -> [[240,8,12]] -> [[360,8,18]]` (**$4.38\times 10^{-4}$, $17.0\times$–$22.1\times$ lower than IBM Gross** and **$4.5\times$ lower than $d=11$ Surface Code**) demonstrates a **circuit-level threshold $p_{\text{th}} > 0.85\%$**.
 
 3. **Unconditionally Commuting Multi-Block Non-CSS Mirror Families (`2B-MB`, `2B-MB-Shift`, `3B-MB`)**:
    - Introduces 2-Block and $m$-Block Hankel-Circulant Mirror constructions that unconditionally satisfy symplectic commutativity over arbitrary finite Abelian groups while avoiding trivial weight-2 kernels.
