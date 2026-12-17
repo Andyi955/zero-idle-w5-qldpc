@@ -6,6 +6,8 @@
 **High-efficiency, low-depth fault-tolerant quantum error-correcting codes discovered via algebraic synthesis, verified by exact SAT/Clifford provers, and benchmarked under calibrated circuit-level depolarizing noise.**
 
 > **Published Preprint (DOI):** [https://doi.org/10.6084/m9.figshare.35360629.v1](https://doi.org/10.6084/m9.figshare.35360629.v1) | **PDF Release:** [v1.0.0](https://github.com/Andyi955/zero-idle-w5-qldpc/releases/tag/v1.0.0) | **Markdown Manuscript:** [PAPER.md](PAPER.md)
+>
+> **Drop-In Quantum Engineering SDK (`depth5-qec`):** [https://github.com/Andyi955/depth5-qec](https://github.com/Andyi955/depth5-qec) | **Live Interactive Biplanar & Schedule Explorer:** [https://andyi955.github.io/depth5-qec/](https://andyi955.github.io/depth5-qec/)
 
 ---
 

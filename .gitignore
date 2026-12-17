@@ -24,6 +24,9 @@ arxiv_submission.tar.gz
 arxiv_ready_to_upload.zip
 arxiv_ready_to_upload.tar.gz
 
+# Standalone Quantum SDK subproject (separate git repo)
+/depth5-qec/
+
 # OS / editor noise
 .DS_Store
 Thumbs.db
