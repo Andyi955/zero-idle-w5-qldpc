@@ -106,7 +106,7 @@ $4$ & $L_{a_{00}^{(2)}}$ ($Q_0$) & $L_{a_{11}^{(2)}}$ ($Q_1$) & $L_{a_{00}^{(1)}
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.96\textwidth]{fig3_zero_idle_schedule.pdf}
+\includegraphics[width=0.90\textwidth]{fig3_zero_idle_schedule.pdf}
 \caption{\textbf{Clifford-verified syndrome-extraction schedule comparison.} (A) IBM Gross $\code{144}{12}{12}$ requires minimum depth $D=7$ ($D=6$ proven \textsc{unsat}), inflicting $1$ idle layer per qubit per round and max hook weight $3$. (B) Our Weight-5 $\mathrm{LP}\text{-}2{\times}2$ family executes in exact Zero-Idle Depth $D=5$ (Theorem~\ref{thm:depth5}), eliminating $100\%$ of idle layers, reducing depth by $29\%$, and capping hook-error weight at $\le 2$.}
 \label{fig:schedule}
 \end{figure*}
@@ -114,7 +114,11 @@ $4$ & $L_{a_{00}^{(2)}}$ ($Q_0$) & $L_{a_{11}^{(2)}}$ ($Q_1$) & $L_{a_{00}^{(1)}
 \begin{proof}
 Each block entry is a bijection of size $\ell$, and every layer $t \in \{0,1,2,3,4\}$ matches the four check blocks $(X_0, X_1, Z_0, Z_1)$ bijectively to the four data-qubit blocks $(Q_0, Q_1, Q_2, Q_3)$, guaranteeing zero collisions and zero idle steps. Because $L_\alpha R_\beta = R_\beta L_\alpha$, every anticommuting overlap between an $X$-check and a $Z$-check occurs in commuting diamond pairs $(L_\alpha, R_\beta)$ intersecting once on $(Q_0,Q_1)$ and once on $(Q_2,Q_3)$. Under $t_Z(m^T) = 4 - t_X(m)$,
 \begin{equation}
-t_X(L_\alpha) < t_Z(R_\beta^T) \iff t_X(L_\alpha) + t_X(R_\beta) < 4 \iff t_X(R_\beta) < t_Z(L_\alpha^T).
+\begin{aligned}
+t_X(L_\alpha) < t_Z(R_\beta^T)
+&\iff t_X(L_\alpha) + t_X(R_\beta) < 4 \\
+&\iff t_X(R_\beta) < t_Z(L_\alpha^T).
+\end{aligned}
 \end{equation}
 Equality cannot occur because $t_X(L_\alpha) \in \{0,2,4\}$ is even while $t_X(R_\beta) \in \{1,3\}$ is odd. Thus every overlapping $(X,Z)$ check pair executes its two anticommuting gates in identical temporal order, yielding zero stray ancilla entanglement. Finally, any single ancilla fault after $j \in \{0,\dots,5\}$ gates spreads to $j$ data qubits, which modulo the weight-5 stabilizer has effective weight $\min(j, 5-j) \le 2$.
 \end{proof}
@@ -211,7 +215,7 @@ All codes passed a five-stage independent verification pipeline:
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=\textwidth]{fig1_pareto_frontier.pdf}
+\includegraphics[width=0.91\textwidth]{fig1_pareto_frontier.pdf}
 \caption{\textbf{Encoding efficiency Pareto frontiers.} (A) Weight-5 ($w=5,\deg=5$) qLDPC efficiency $Q = kd^2/n$ vs.\ data qubits $n$. Our Zero-Idle Depth-5 $\mathrm{LP}\text{-}2{\times}2$ family $\code{20L}{8}{L}$ (red curve) breaks cleanly past the 2025--2026 Weight-5 ceiling ($Q=4.29$)~\cite{Ye2025BB5,CruzBenito2026LLMBB5} starting with exact SAT-proven $\code{220}{8}{11}^*$ ($Q=4.40$) and scaling linearly to $\code{360}{8}{18}$ ($Q=7.20$, $+68\%$). (B) Weight-6 non-CSS ($\mathrm{2B\text{-}MB}$, $\mathrm{3B\text{-}MB}$) and non-Abelian frontier. SAT-certified genuinely non-CSS codes (pink stars) surpass the March 2026 Mirror Code ceiling ($Q=7.62$)~\cite{Khesin2026Mirror} up to $\code{378}{10}{23}$ ($Q=13.99$, $+84\%$), while non-Abelian $\mathrm{NA\text{-}2BGA}$ codes reach $\code{378}{24}{16}$ ($Q=16.25$).}
 \label{fig:pareto}
 \end{figure*}
@@ -287,7 +291,7 @@ $\mathbf{\code{378}{10}{23}}$ & $\mathrm{3B\text{-}MB}$ / $\Z_7{\times}\Z_{18}$ 
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.98\textwidth]{fig2_circuit_level_performance.pdf}
+\includegraphics[width=0.91\textwidth]{fig2_circuit_level_performance.pdf}
 \caption{\textbf{Calibrated 6-round circuit-level depolarizing noise benchmarks (Serial BP+OSD-CS).} (A) Logical error rate per logical qubit per round $P_L/(k\cdot\mathrm{round})$ across physical noise $p \in [0.15\%, 0.80\%]$ with $95\%$ Wilson confidence intervals (up to $50{,}000$ shots/point). (B) Hardware overhead ($2n/k$) vs.\ logical error rate at $p=0.60\%$; our Zero-Idle Depth-5 codes strictly dominate the Pareto frontier.}
 \label{fig:perf}
 \end{figure*}
@@ -323,7 +327,7 @@ Ours: $\mathrm{LP}\text{-}2{\times}2$ $\code{196}{12}{14}$ & 6 / 7 & 32.7 & --- 
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.98\textwidth]{fig4_biplanar_and_scaling.pdf}
+\includegraphics[width=0.91\textwidth]{fig4_biplanar_and_scaling.pdf}
 \caption{\textbf{Biplanar hardware layout and low-noise power-law scaling.} (A) Exact zero-crossing Thickness-2 decomposition of Weight-5 $\mathrm{LP}\text{-}2{\times}2$ (Theorem~\ref{thm:biplanar}): Planar Layer 1 (degree $2$, simple even cycles) plus Planar Layer 2 (degree $3$, circular prisms $C_{2L}\square K_2$). (B) Log-log power-law fits $P_L/(k\cdot\mathrm{round}) \propto p^\alpha$ across our merged high-shot dataset (up to $50{,}000$ shots/point).}
 \label{fig:biplanar_scaling}
 \end{figure*}
@@ -343,7 +347,7 @@ Because current neutral-atom tweezer arrays, trapped-ion QCCD architectures, and
 
 \emph{Limitations.} Exhaustive exact SAT proofs of minimum distance for $n \ge 240, d \ge 12$ remain computationally demanding (consistent with Ref.~\cite{Bravyi2024Gross}); extending exact distance certificates beyond our proven $\code{220}{8}{11}^*$ and SAT lower bounds ($d \ge 11$ for $\code{240}{8}{12}$, $d \ge 10$ for $\code{360}{8}{18}$) via distributed SAT or algebraic branch-and-bound, as well as rare-event importance sampling below $p = 0.1\%$, remain valuable directions for future work.
 
-\emph{Reproducibility.} All Rust source code, exported parity-check matrices, SAT certificates, Clifford-verified circuits, zero-crossing biplanar verifiers, fold-transversal gate checks, and raw Monte Carlo logs are publicly archived alongside this manuscript so that every theorem, table, and figure can be independently reproduced.
+\emph{Reproducibility.} All Rust source code, exported parity-check matrices, SAT certificates, Clifford-verified circuits, zero-crossing biplanar verifiers, fold-transversal gate checks, and raw Monte Carlo logs are publicly archived at \url{https://github.com/Andyi955/zero-idle-w5-qldpc} so that every theorem, table, and figure can be independently reproduced.
 
 \begin{acknowledgments}
 Computational discovery, algebraic exploration, verification tooling, and manuscript preparation were assisted by Gemini~4~Neon and automated software engineering tools; every mathematical theorem, SAT certificate, Clifford circuit propagation, biplanar 2D embedding, and circuit-level Monte Carlo benchmark reported herein was independently executed and verified via deterministic solvers and open-source code, and the author takes full responsibility for all contents of this work.
